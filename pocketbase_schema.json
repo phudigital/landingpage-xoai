@@ -1,0 +1,92 @@
+[
+  {
+    "id": "mango_landing",
+    "name": "mango_landing",
+    "type": "base",
+    "system": false,
+    "schema": [
+      {
+        "id": "hero_title",
+        "name": "hero_title",
+        "type": "text",
+        "required": true,
+        "options": {
+          "min": null,
+          "max": 200,
+          "pattern": ""
+        }
+      },
+      {
+        "id": "hero_description",
+        "name": "hero_description",
+        "type": "text",
+        "required": true,
+        "options": {
+          "min": null,
+          "max": 500,
+          "pattern": ""
+        }
+      },
+      {
+        "id": "hero_image",
+        "name": "hero_image",
+        "type": "file",
+        "required": true,
+        "options": {
+          "maxSelect": 1,
+          "maxSize": 5242880,
+          "mimeTypes": [
+            "image/jpeg",
+            "image/png",
+            "image/webp"
+          ],
+          "thumbs": [
+            "100x100",
+            "500x500"
+          ]
+        }
+      },
+      {
+        "id": "price_per_kg",
+        "name": "price_per_kg",
+        "type": "number",
+        "required": true,
+        "options": {
+          "min": 0,
+          "max": null
+        }
+      },
+      {
+        "id": "product_details",
+        "name": "product_details",
+        "type": "editor",
+        "required": false,
+        "options": {}
+      },
+      {
+        "id": "cta_link",
+        "name": "cta_link",
+        "type": "url",
+        "required": true,
+        "options": {
+          "exceptDomains": null,
+          "onlyDomains": null
+        }
+      },
+      {
+        "id": "is_active",
+        "name": "is_active",
+        "type": "bool",
+        "required": false,
+        "options": {}
+      }
+    ],
+    "indexes": [],
+    "listRule": "@request.auth.id != '' || is_active = true",
+    "viewRule": "@request.auth.id != '' || is_active = true",
+    "createRule": "@request.auth.id != ''",
+    "updateRule": "@request.auth.id != ''",
+    "deleteRule": "@request.auth.id != ''",
+    "options": {}
+  }
+]

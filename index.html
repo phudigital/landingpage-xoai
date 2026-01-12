@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Xoài Cao Lãnh - Hương Vị Miền Tây</title>
+    <meta name="description" content="Chuyên cung cấp Xoài Cao Lãnh, Đồng Tháp chính gốc. Ngọt lịm, thơm ngon, chuẩn VietGAP." />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+    <script>
+      // Fallback in case of module error
+      window.addEventListener('error', function(e) {
+        if(e.message && e.message.includes('src/main.jsx')) {
+           document.body.innerHTML = '<h1 style="color:red; text-align:center; margin-top:50px">Lỗi khởi động React. Vui lòng kiểm tra Console.</h1>';
+        }
+      });
+    </script>
+  </body>
+</html>
